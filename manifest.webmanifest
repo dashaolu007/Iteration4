@@ -1,0 +1,14 @@
+{
+  "name": "Medivo Connected Health Technology",
+  "short_name": "Medivo",
+  "description": "Connected digital health platforms for clinical workflow, patient engagement, AI-assisted operations, analytics and interoperability.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#06172B",
+  "theme_color": "#006B64",
+  "icons": [
+    { "src": "assets/img/favicon-256.png", "sizes": "256x256", "type": "image/png", "purpose": "any maskable" },
+    { "src": "assets/img/apple-touch-icon.png", "sizes": "180x180", "type": "image/png" }
+  ]
+}
